@@ -68,19 +68,19 @@ Pressing `c` always copies the underlying pretty-printed JSON payload — never 
 Install from npm:
 
 ```bash
-pi install npm:pi-system-prompt-viewer
+pi install npm:@eggmasonvalue/pi-context-inspector
 ```
 
 Or install directly from GitHub:
 
 ```bash
-pi install git:github.com/eggmasonvalue/pi-system-prompt-viewer
+pi install git:github.com/eggmasonvalue/pi-context-inspector
 ```
 
 To try it for one session without adding it to your settings:
 
 ```bash
-pi -e npm:pi-system-prompt-viewer
+pi -e npm:@eggmasonvalue/pi-context-inspector
 ```
 
 ## Requirements

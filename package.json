@@ -1,5 +1,5 @@
 {
-  "name": "pi-system-prompt-viewer",
+  "name": "@eggmasonvalue/pi-context-inspector",
   "version": "2.1.0",
   "private": false,
   "type": "module",
@@ -18,13 +18,13 @@
     "debugging"
   ],
   "license": "Apache-2.0",
-  "homepage": "https://github.com/eggmasonvalue/pi-system-prompt-viewer#readme",
+  "homepage": "https://github.com/eggmasonvalue/pi-context-inspector#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/eggmasonvalue/pi-system-prompt-viewer.git"
+    "url": "https://github.com/eggmasonvalue/pi-context-inspector.git"
   },
   "bugs": {
-    "url": "https://github.com/eggmasonvalue/pi-system-prompt-viewer/issues"
+    "url": "https://github.com/eggmasonvalue/pi-context-inspector/issues"
   },
   "publishConfig": {
     "access": "public"
@@ -48,6 +48,6 @@
     "extensions": [
       "./extensions"
     ],
-    "image": "https://raw.githubusercontent.com/eggmasonvalue/pi-system-prompt-viewer/main/assets/system-footprint.png"
+    "image": "https://raw.githubusercontent.com/eggmasonvalue/pi-context-inspector/main/assets/system-footprint.png"
   }
 }
